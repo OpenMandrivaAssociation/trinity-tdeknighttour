@@ -19,13 +19,12 @@
 Name:			trinity-%{tde_pkg}
 Summary:		A logic game for TDE
 Version:		14.1.6
-Release:		1
-
+Release:		2
 License:		GPLv2+
 Group:			Applications/Utilities
 
 
-URL:			http://www.trinitydesktop.org/
+URL:			https://www.trinitydesktop.org/
 
 Source0:		https://mirror.ppa.trinitydesktop.org/trinity/releases/R%{version}/main/applications/games/%{tarball_name}-%{version}.tar.xz
 
